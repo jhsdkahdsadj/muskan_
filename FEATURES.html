@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Preview - Features Overview</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .feature-card {
+            background: linear-gradient(135deg, #667eea22, #764ba222);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 2px solid #667eea44;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .tech-stack {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+        .tech-stack h2 {
+            color: #333;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .tech-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+        .tech-badge {
+            background: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            color: #667eea;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .screenshot-section {
+            margin: 3rem 0;
+            text-align: center;
+        }
+        .screenshot-section h2 {
+            margin-bottom: 2rem;
+            color: #333;
+        }
+        .screenshots {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .screenshot-box {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            border-radius: 10px;
+            padding: 2rem;
+            aspect-ratio: 16/9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #667eea;
+            font-weight: 600;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        .cta-section {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 3rem;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+        }
+        .cta-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        .cta-btn {
+            background: white;
+            color: #667eea;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+            display: inline-block;
+        }
+        .cta-btn:hover {
+            transform: translateY(-3px);
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        .stat-box {
+            padding: 1.5rem;
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat-label {
+            color: #666;
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 768px) {
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔮 Muskan Singh Portfolio</h1>
+        <p class="subtitle">Advanced, Responsive & Fully Animated Portfolio Website</p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Responsive</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">6</div>
+                <div class="stat-label">Sections</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">0</div>
+                <div class="stat-label">Dependencies*</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">2000+</div>
+                <div class="stat-label">Lines of Code</div>
+            </div>
+        </div>
+        <p style="text-align: center; color: #999; font-size: 0.85rem; margin-top: -1rem;">*Only Font Awesome for icons</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Modern Design</h3>
+                <p>Dark theme with beautiful gradients, glassmorphism effects, and smooth animations throughout.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Custom Cursor</h3>
+                <p>Animated custom cursor that follows your mouse with smooth transitions and hover effects.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Particle Animation</h3>
+                <p>50 animated particles creating a dynamic background effect in the hero section.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⌨️</div>
+                <h3>Typing Effect</h3>
+                <p>Dynamic typing animation that cycles through multiple professional titles.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Animated Stats</h3>
+                <p>Counters that animate from 0 when scrolled into view, skill bars with smooth progress.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Project Filtering</h3>
+                <p>Filter projects by category (IoT, Automation, Power Systems) with smooth transitions.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Fully Responsive</h3>
+                <p>Perfect layout on all devices - desktop, tablet, and mobile with hamburger menu.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Performance</h3>
+                <p>Optimized with Intersection Observer, efficient CSS animations, and minimal dependencies.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎬</div>
+                <h3>Scroll Animations</h3>
+                <p>Elements fade in and slide up as you scroll, creating an engaging user experience.</p>
+            </div>
+        </div>
+
+        <div class="tech-stack">
+            <h2>🛠️ Built With</h2>
+            <div class="tech-badges">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">CSS Grid</span>
+                <span class="tech-badge">Flexbox</span>
+                <span class="tech-badge">Intersection Observer</span>
+                <span class="tech-badge">CSS Animations</span>
+                <span class="tech-badge">Responsive Design</span>
+                <span class="tech-badge">Font Awesome</span>
+            </div>
+        </div>
+
+        <div class="screenshot-section">
+            <h2>📸 Portfolio Sections</h2>
+            <div class="screenshots">
+                <div class="screenshot-box">🏠 Hero Section<br>with Profile</div>
+                <div class="screenshot-box">👤 About Me<br>& Education</div>
+                <div class="screenshot-box">💼 Professional<br>Experience</div>
+                <div class="screenshot-box">🚀 Featured<br>Projects</div>
+                <div class="screenshot-box">⚡ Skills &<br>Expertise</div>
+                <div class="screenshot-box">📧 Contact<br>Form</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Ready to Launch Your Portfolio? 🚀</h2>
+            <p style="margin-bottom: 2rem; font-size: 1.1rem;">Everything is ready - just open index.html in your browser!</p>
+            
+            <h3 style="margin: 2rem 0 1rem;">📦 What's Included:</h3>
+            <ul style="list-style: none; padding: 0; line-height: 2;">
+                <li>✅ index.html - Complete HTML structure</li>
+                <li>✅ styles.css - 1525 lines of beautiful CSS</li>
+                <li>✅ script.js - 487 lines of interactive JavaScript</li>
+                <li>✅ profile.jpg - Your professional photo</li>
+                <li>✅ README.md - Comprehensive documentation</li>
+                <li>✅ QUICK_START.md - Get started in 30 seconds</li>
+            </ul>
+
+            <div class="cta-buttons">
+                <span class="cta-btn">🎨 Fully Customizable</span>
+                <span class="cta-btn">📱 Mobile Ready</span>
+                <span class="cta-btn">⚡ Zero Build Process</span>
+            </div>
+
+            <p style="margin-top: 2rem; opacity: 0.9;">
+                Just double-click index.html and you're live! 🎉
+            </p>
+        </div>
+
+        <div style="margin-top: 3rem; padding: 2rem; background: #f8f9fa; border-radius: 15px; text-align: center;">
+            <h3 style="color: #333; margin-bottom: 1rem;">💡 Quick Customization Tips</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; text-align: left; max-width: 800px; margin: 0 auto;">
+                <div>
+                    <strong style="color: #667eea;">Colors:</strong>
+                    <p style="color: #666; font-size: 0.9rem;">Edit CSS variables in styles.css</p>
+                </div>
+                <div>
+                    <strong style="color: #667eea;">Content:</strong>
+                    <p style="color: #666; font-size: 0.9rem;">Update text in index.html</p>
+                </div>
+                <div>
+                    <strong style="color: #667eea;">Animations:</strong>
+                    <p style="color: #666; font-size: 0.9rem;">Adjust timing in script.js</p>
+                </div>
+                <div>
+                    <strong style="color: #667eea;">Deploy:</strong>
+                    <p style="color: #666; font-size: 0.9rem;">Drag to Netlify Drop - instant live site!</p>
+                </div>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 3rem; color: #999; font-size: 0.9rem;">
+            Built with 💜 for Muskan Singh | Electrical & Electronics Engineering Student @ SRM University
+        </p>
+    </div>
+</body>
+</html>
